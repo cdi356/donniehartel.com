@@ -9,6 +9,7 @@ ul { list-style: none; padding: 0; }
 header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 48px; padding-bottom: 64px; }
 h1 { font-size: 30px; font-weight: 600; line-height: 1.15; letter-spacing: -.02em; }
 header p { color: var(--dim); }
+header > p { margin-left: auto; text-align: right; }
 header a { color: var(--ink); }
 
 section + section { margin-top: 80px; }
@@ -26,6 +27,7 @@ dd { margin-top: 4px; color: var(--dim); text-wrap: pretty; }
 @media (max-width: 760px) {
   body { padding: 36px 24px 72px; }
   header { padding-bottom: 44px; }
+  header > p { margin-left: 0; text-align: left; }
   .row { grid-template-columns: 1fr; gap: 10px; }
   h3 { font-size: 27px; }
   dl { grid-template-columns: 1fr; }
