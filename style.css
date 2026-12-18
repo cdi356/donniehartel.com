@@ -77,24 +77,6 @@ summary:hover, details[open] > summary { background: var(--pink-deep); }
   details[open]::details-content { block-size: auto; }
 }
 
-/* pictures */
-.shots {
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: 1.75rem clamp(.75rem, 1.5vw, 1.5rem);
-  margin-top: 2rem;
-}
-figure { display: flex; flex-direction: column; min-width: 0; }
-figure img { display: block; width: 100%; height: auto; background: var(--ink); object-fit: cover; }
-figcaption { padding-top: .5rem; font-size: 1rem; }
-
-.december { grid-column: span 8; }
-.stage { grid-column: span 4; height: 0; min-height: 100%; }  /* match the photo beside it */
-.board, .mutes { grid-column: span 6; }
-
-.stage img { flex: 1; min-height: 0; height: 0; }
-.board img, .mutes img { aspect-ratio: 3 / 2; }
-
 footer {
   display: grid;
   gap: 1.5rem;
@@ -110,8 +92,4 @@ footer a { font-weight: 700; }
   summary { grid-template-columns: 1fr; padding-block: .8rem .9rem; }
   .who { margin: .1rem 0 .25rem; }
   .body > p { margin-left: 0; }
-  .shots { gap: 1.5rem; }
-  .shots > figure { grid-column: 1 / -1; }
-  .stage { height: auto; min-height: 0; }
-  .stage img { flex: none; height: auto; }
 }
